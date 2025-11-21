@@ -85,7 +85,7 @@ class Television:
     def __str__(self):
         """
         Example: Power = [status], Channel = [channel], Volume = [volume]
-        :return: String representation of the TV
+        :return: String representation of the TV. 
         """
         if self.__status and self.__muted:
             current_volume = 0

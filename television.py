@@ -49,7 +49,7 @@ class Television:
         When going down after the min channel reached it goes back up to the max channel
         """
         if self.__status:
-            if self.__channel == Television.MAX_CHANNEL:
+            if self.__channel == Television.MIN_CHANNEL:
                 self.__channel = Television.MAX_CHANNEL
             else:
                 self.__channel -= 1
